@@ -68,7 +68,7 @@ These findings should be checked against the final dashboard values before publi
 ## Project Files
 
 * `Sales_Analysis_Dashboard.pbix` — Power BI report file.
-* `Power_BI_Sales_Dashboard.png` — Dashboard preview image.
+* `Sales_Analysis_Dashboard.png` — Dashboard preview image.
 
 ## Dataset
 
