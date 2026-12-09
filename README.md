@@ -6,7 +6,7 @@ This project presents an interactive Sales Analysis Dashboard built using Micros
 
 ## Dashboard Preview
 
-![Sales Dashboard Preview](Sales_Analysis_Dashboard.png)
+![Sales Dashboard Preview](./Sales_Analysis_Dashboard.png)
 
 ## Tools Used
 
