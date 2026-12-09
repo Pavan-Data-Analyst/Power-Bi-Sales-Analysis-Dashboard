@@ -24,7 +24,6 @@ This project presents an interactive Sales Analysis Dashboard built using Micros
 * Total Orders
 * Total Quantity
 * Profit Margin
-* Average Sales per Order
 
 ### Sales Analysis
 
